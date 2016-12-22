@@ -1,5 +1,6 @@
 # DUNEND
-## setup environment 
+
+## Setup environment 
 
 ```bash
 
@@ -7,6 +8,7 @@
 
 ```
 
+## Compilation
 ```bash
 > gegede-cli IDggd.cfg NDggd.cfg -w World -o test.gdml
 ```
