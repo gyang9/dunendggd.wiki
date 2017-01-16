@@ -10,5 +10,5 @@
 
 ## Compilation
 ```bash
-> gegede-cli IDggd.cfg NDggd.cfg SECggd.cfg -w World -o test.gdml
+> gegede-cli PRIMggd.cfg NDggd.cfg SECggd.cfg -w World -o test.gdml
 ```
